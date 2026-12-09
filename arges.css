@@ -1,7 +1,6 @@
 @font-face {
   font-family: 'Arges Normal';
-  src: url('https://delaunayplus.com/assets/arges/arges-normalextrabold.woff2') format('woff2'),
-       url('https://delaunayplus.com/assets/arges/arges-normalextrabold.woff') format('woff');
+  src: url('https://valentindelaunayproductions.github.io/mailjet-fonts/arges-normalextrabold.woff') format('woff');
   font-weight: 800;
   font-style: normal;
 }
