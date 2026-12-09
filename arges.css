@@ -1,17 +1,33 @@
-/* Version droite (Normal) */
+/* Texte normal (400) et Gras (700) -> Version droite */
 @font-face {
   font-family: 'Arges Normal';
   src: url('https://valentindelaunayproductions.github.io/mailjet-fonts/arges-normalextrabold.woff2') format('woff2'),
        url('https://valentindelaunayproductions.github.io/mailjet-fonts/arges-normalextrabold.woff') format('woff');
-  font-weight: 800;
+  font-weight: 400;
   font-style: normal;
 }
 
-/* Version italique (Oblique) */
+@font-face {
+  font-family: 'Arges Normal';
+  src: url('https://valentindelaunayproductions.github.io/mailjet-fonts/arges-normalextrabold.woff2') format('woff2'),
+       url('https://valentindelaunayproductions.github.io/mailjet-fonts/arges-normalextrabold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Italique (400) et Gras Italique (700) -> Version oblique */
 @font-face {
   font-family: 'Arges Normal';
   src: url('https://valentindelaunayproductions.github.io/mailjet-fonts/arges-normalextraboldoblique.woff2') format('woff2'),
        url('https://valentindelaunayproductions.github.io/mailjet-fonts/arges-normalextraboldoblique.woff') format('woff');
-  font-weight: 800;
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Arges Normal';
+  src: url('https://valentindelaunayproductions.github.io/mailjet-fonts/arges-normalextraboldoblique.woff2') format('woff2'),
+       url('https://valentindelaunayproductions.github.io/mailjet-fonts/arges-normalextraboldoblique.woff') format('woff');
+  font-weight: 700;
   font-style: italic;
 }
